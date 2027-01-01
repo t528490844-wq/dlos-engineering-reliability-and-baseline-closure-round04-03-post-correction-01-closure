@@ -1,0 +1,13 @@
+5420c76f1f355219f228ecdf1157d40ecb5c8094	refs/heads/master
+b594f7d7cb391d55922febae52a50c0e0c1662a5	refs/heads/qoder/s1.5.1-audit
+7fce9bb2e0b910c78f0a493c2de48b7df13f3754	refs/tags/v0.34-baseline
+df490dc520cc418be15dd5b40e9437f466b2d65f	refs/tags/v0.34-baseline^{}
+46d12f2f2002b7e89f96226dc0d868287420a269	refs/tags/v0.35-s1
+ec973397396afb5ac66964a143a4ccaae767d8b0	refs/tags/v0.35-s1^{}
+d23450333bed055e8e200314679efc221f0395f2	refs/tags/v0.35-s1.5
+2cbadd0f6a914d535570a6435e083a85ef128a6d	refs/tags/v0.35-s1.5-rework
+53e5432d4d818cfebf310abe3e1cce4d91dc1c85	refs/tags/v0.35-s1.5-rework-r1
+2aa84363e3efa7125ce866f82894c96462ced4eb	refs/tags/v0.35-s1.6-reserve
+2a51113230905a944e6acb685afe0eb615f91c4e	refs/tags/v0.35.6
+7a6cc5f7b539e99ca1d25cc4a80708d79e3a3d98	refs/tags/v0.35.7
+6be35dc0552ed5daf01a59b7eec2023b00fc3d7f	refs/tags/v0.35.8
