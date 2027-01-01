@@ -1,0 +1,38 @@
+{
+  "schema": "dlos.postcorr01.rollback-drill.v1",
+  "captured_utc": "2027-01-01T06:04:06Z",
+  "target": "E:\\DLOS-POSTCORR01-ROLLBACK-SITE",
+  "formal_untouched": true,
+  "all_ok": true,
+  "baseline_file_count": 17,
+  "baseline_sha256": "233496fc12b6b6b1e2c564e11169dc2cc5005983c9b20d125a6f0967c63e8106",
+  "deploy": {
+    "rc": 0,
+    "ok": true,
+    "registered_files_matched": 10,
+    "unregistered_changed": []
+  },
+  "applied_functional_check": {
+    "launch_formal_root_rc": 4,
+    "preflight_reject": true,
+    "isolation_module_loaded_from_target": true,
+    "isolation_module_path": "E:\\DLOS-POSTCORR01-ROLLBACK-SITE\\jarvis\\isolation.py",
+    "ok": true
+  },
+  "version_mismatch_stop": {
+    "rc": 3,
+    "stopped_reason": "version_mismatch_no_writes",
+    "no_writes": true,
+    "ok": true
+  },
+  "rollback": {
+    "rc": 0,
+    "ok": true,
+    "registered_restored": 10,
+    "added_file_removed": true,
+    "snapshot_equal_baseline": true,
+    "baseline_sha256": "233496fc12b6b6b1e2c564e11169dc2cc5005983c9b20d125a6f0967c63e8106",
+    "after_rollback_sha256": "233496fc12b6b6b1e2c564e11169dc2cc5005983c9b20d125a6f0967c63e8106"
+  },
+  "simulated_site_cleaned": true
+}

@@ -1,0 +1,27 @@
+{
+  "history_source": "C:\\Users\\SHAONVDEMENG\\Desktop\\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-03-IMPLEMENTATION-01-CORRECTION-01\\05-evidence\\wp05-formal-protection-final.json",
+  "formal_file_count_now": 1511,
+  "formal_total_bytes_now": 9465126632,
+  "formal_file_count_history": 1511,
+  "formal_total_bytes_history": 9465126632,
+  "formal_count_matches_history": true,
+  "formal_bytes_matches_history": true,
+  "audit_sha_now": "8f196894d07862eeffced9ba7fb669e0759a1bc90710210b0000f4d34e49a970",
+  "audit_sha_history": "8f196894d07862eeffced9ba7fb669e0759a1bc90710210b0000f4d34e49a970",
+  "audit_matches_history": true,
+  "audit_records_now": 142,
+  "audit_records_history": 142,
+  "acl_targets_now": 22,
+  "acl_all_match_history_expected": true,
+  "shortcut_sha_now": "3464bdd2b0978dc156ed39ea2472c78fab0dd34269f231f86aa34e986bbddae3",
+  "shortcut_matches_history": true,
+  "source_head_now": "e0171d8d45b189ed1034cab2a69570ecee786b44",
+  "source_head_history": null,
+  "vs_history_formal_before": {
+    "history_captured_utc": "2027-01-01T03:23:38Z",
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "identical": true
+  }
+}

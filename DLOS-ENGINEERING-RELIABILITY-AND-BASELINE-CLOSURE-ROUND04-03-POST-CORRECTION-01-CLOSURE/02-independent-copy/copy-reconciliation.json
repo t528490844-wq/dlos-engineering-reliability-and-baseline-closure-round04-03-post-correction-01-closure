@@ -1,0 +1,38 @@
+{
+  "schema": "dlos.postcorr01.copy-reconciliation.v1",
+  "captured_utc": "2027-01-01T05:56:26Z",
+  "test_root": "E:\\DLOS-POSTCORR01-TEST",
+  "test_root_identity": {
+    "st_dev": 14309747575755868591,
+    "st_ino": 1688849860528194,
+    "volume": "E:"
+  },
+  "created_utc": "2027-01-01T05:53:23Z",
+  "copy_started_utc": "2027-01-01T05:53:23Z",
+  "copy_finished_utc": "2027-01-01T05:56:26Z",
+  "copy_seconds": 182.63,
+  "categories": {
+    "model": 1,
+    "runtime": 20,
+    "config": 1,
+    "test_data": 0
+  },
+  "test_data_note": "冻结候选输入 01-remediation 不含 data/ 目录；测试数据由隔离初始化在测试根 data/ 下创建，无外部测试数据依赖。",
+  "excluded_from_runtime": [
+    "runtime/*.log（运行日志，非运行依赖）"
+  ],
+  "source_file_count": 22,
+  "dest_file_count": 22,
+  "source_total_bytes": 5092385189,
+  "dest_total_bytes": 5092385189,
+  "count_match": true,
+  "bytes_match": true,
+  "sha_mismatch": [],
+  "missing": [],
+  "extra": [],
+  "failed": [],
+  "all_independent": true,
+  "all_sha_consistent": true,
+  "hardlink_used": false,
+  "all_ok": true
+}

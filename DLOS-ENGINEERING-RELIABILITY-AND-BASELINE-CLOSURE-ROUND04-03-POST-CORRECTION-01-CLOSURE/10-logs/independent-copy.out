@@ -1,0 +1,24 @@
+creating new test root E:\DLOS-POSTCORR01-TEST ...
+[model] Qwen3-8B-Q4_K_M.gguf: 5027783488 B sha=d98cdcbd03e1 indep=True result=PASS
+[runtime] backend-manifest.json: 981 B sha=10a2cee0f759 indep=True result=PASS
+[runtime] display-data.json: 27291 B sha=1ab08c530ac4 indep=True result=PASS
+[runtime] engine-protocol-server-artifacts.json: 719 B sha=16dbab366ef9 indep=True result=PASS
+[runtime] ggml-base.dll: 727224 B sha=e5e30600e93b indep=True result=PASS
+[runtime] ggml-cpu.dll: 1124024 B sha=2706db228c8c indep=True result=PASS
+[runtime] ggml-vulkan.dll: 43378360 B sha=7a2ba3386fed indep=True result=PASS
+[runtime] ggml_llamacpp.dll: 71864 B sha=a43618fc8eb8 indep=True result=PASS
+[runtime] liblmstudio_bindings_vulkan.node: 171192 B sha=c5f4f033f662 indep=True result=PASS
+[runtime] llama-common.dll: 4473528 B sha=789e9c771a67 indep=True result=PASS
+[runtime] llama-server-impl.dll: 2967736 B sha=90d5690c3858 indep=True result=PASS
+[runtime] llama-server.exe: 21688 B sha=97e90fb59b1b indep=True result=PASS
+[runtime] llama.dll: 3609784 B sha=7b97fe727f9f indep=True result=PASS
+[runtime] llm_engine.dll: 3605688 B sha=a509785546b1 indep=True result=PASS
+[runtime] llm_engine_vulkan.node: 435384 B sha=ad149aa2f167 indep=True result=PASS
+[runtime] lmstudiocore.dll: 588472 B sha=0be150dde370 indep=True result=PASS
+[runtime] MSVCP140.dll: 652136 B sha=59d325227321 indep=True result=PASS
+[runtime] mtmd.dll: 2285240 B sha=191dcd26d40d indep=True result=PASS
+[runtime] VCOMP140.dll: 213864 B sha=294397f642d8 indep=True result=PASS
+[runtime] VCRUNTIME140.dll: 176488 B sha=eb1ee979bf02 indep=True result=PASS
+[runtime] VCRUNTIME140_1.dll: 50544 B sha=a14b4a42a2c6 indep=True result=PASS
+[config] config.toml: 19494 B sha=b1cddce6ee07 indep=True result=PASS
+RECON: {'schema': 'dlos.postcorr01.copy-reconciliation.v1', 'captured_utc': '2027-01-01T05:56:26Z', 'test_root': 'E:\\DLOS-POSTCORR01-TEST', 'created_utc': '2027-01-01T05:53:23Z', 'copy_started_utc': '2027-01-01T05:53:23Z', 'copy_finished_utc': '2027-01-01T05:56:26Z', 'copy_seconds': 182.63, 'categories': {'model': 1, 'runtime': 20, 'config': 1, 'test_data': 0}, 'test_data_note': '冻结候选输入 01-remediation 不含 data/ 目录；测试数据由隔离初始化在测试根 data/ 下创建，无外部测试数据依赖。', 'excluded_from_runtime': ['runtime/*.log（运行日志，非运行依赖）'], 'source_file_count': 22, 'dest_file_count': 22, 'source_total_bytes': 5092385189, 'dest_total_bytes': 5092385189, 'count_match': True, 'bytes_match': True, 'sha_mismatch': [], 'missing': [], 'extra': [], 'failed': [], 'all_independent': True, 'all_sha_consistent': True, 'hardlink_used': False, 'all_ok': True}

@@ -1,0 +1,284 @@
+{
+  "schema": "dlos.postcorr01.site-baseline.v1",
+  "captured_utc": "2027-01-01T05:52:39Z",
+  "host": "DESKTOP-CU7QI36",
+  "user": "SHAONVDEMENG",
+  "python": "3.13.14",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "source_repo": {
+    "path_requested": "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis",
+    "path_resolved": "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis",
+    "exists": true,
+    "head": "e0171d8d45b189ed1034cab2a69570ecee786b44",
+    "branch": "master",
+    "tracked_diff_bytes": 0,
+    "tracked_diff_numstat": "",
+    "staged_diff_bytes": 0,
+    "staged_diff_numstat": "",
+    "untracked_file_count": 5172,
+    "untracked_list_sha256": "9d06319eecc96c88e0cfa3fc3e992765e44cf475676f6a2a4da1e0c2cf295938",
+    "untracked_top_level": {
+      "deliver": 4483,
+      "\"deliver": 684,
+      "q12": 4,
+      "tests": 1
+    },
+    "untracked_sample": [
+      "deliver/v035/s151/Q12-GLM-Fourth-Round-Independent-Proof-Audit-03/14-GATE-INDEPENDENT-AUDIT.md",
+      "deliver/v035/s151/Q12-GLM-Fourth-Round-Independent-Proof-Audit-03/216-OBLIGATION-EVIDENCE-AUDIT.md",
+      "deliver/v035/s151/Q12-GLM-Fourth-Round-Independent-Proof-Audit-03/CLAV-PROOF-AUDIT.md",
+      "deliver/v035/s151/Q12-GLM-Fourth-Round-Independent-Proof-Audit-03/CROSS-PART-EXACTNESS-AUDIT.md",
+      "deliver/v035/s151/Q12-GLM-Fourth-Round-Independent-Proof-Audit-03/HAND-LR-PROOF-AUDIT.md",
+      "deliver/v035/s151/Q12-GLM-Fourth-Round-Independent-Proof-Audit-03/HEAD-DEGREE-PROOF-AUDIT.md",
+      "deliver/v035/s151/Q12-GLM-Fourth-Round-Independent-Proof-Audit-03/INDEPENDENT-PROOF-AUDIT.md",
+      "deliver/v035/s151/Q12-GLM-Fourth-Round-Independent-Proof-Audit-03/OWNER-DECISION-BOUNDARY.md",
+      "deliver/v035/s151/Q12-GLM-Fourth-Round-Independent-Proof-Audit-03/README.md",
+      "deliver/v035/s151/Q12-GLM-Fourth-Round-Independent-Proof-Audit-03/RUNNER-AND-TEST-TRUST-AUDIT.md"
+    ],
+    "ignored_untracked_count": 25539,
+    "tag_at_head": [],
+    "git_describe": "v0.35.8-5-ge0171d8",
+    "nearest_tag": "v0.35.8",
+    "nearest_tag_commit": "6be35dc0552ed5daf01a59b7eec2023b00fc3d7f",
+    "tag_equals_head": false,
+    "head_commits_ahead_of_tag": "5",
+    "version_string": "0.35.8",
+    "version_source": "jarvis/__init__.py",
+    "key_files": {
+      "config.toml": {
+        "exists": true,
+        "sha256": "b1cddce6ee07cc8285b3d6910ad95b65800025b437cc3dc560022f94c9761a2f",
+        "bytes": 19494
+      },
+      "launch.pyw": {
+        "exists": true,
+        "sha256": "13802eba9f6fd3e47b212af3e12c9e2ffa01218146c83dc9f23ded524f693307",
+        "bytes": 3119
+      },
+      "app.py": {
+        "exists": true,
+        "sha256": "a3f40a2bce6a1b9c37939e5ccbdec7f2bc604ecd475a59924d34d8393afc3b26",
+        "bytes": 2154
+      },
+      "core_main.py": {
+        "exists": true,
+        "sha256": "4645a7d4205614f14d66433cbde1a77096d72a0d48834a9c7961b7af1c385d96",
+        "bytes": 2093
+      },
+      "inference_main.py": {
+        "exists": true,
+        "sha256": "2b34334550429811a97492ac98c810753fbd805ccaf22dfdbd9ceb8e322137a3",
+        "bytes": 4607
+      },
+      "Jarvis.bat": {
+        "exists": true,
+        "sha256": "ef23432afbaa61b16383ab479b7a617d02ac3131ab2bace34f1704d0e135b8ba",
+        "bytes": 204
+      },
+      "run.bat": {
+        "exists": true,
+        "sha256": "8fbc5d4849b4384274aa310da31e195bd6fde9c43a2b7863074dca3c7846ad0c",
+        "bytes": 83
+      },
+      "jarvis/__init__.py": {
+        "exists": true,
+        "sha256": "12ad37e20613e00af24b7973cca27701289be01c6ad0d98a7c0f063bc884674f",
+        "bytes": 542
+      },
+      "jarvis/config.py": {
+        "exists": true,
+        "sha256": "6da0e27d65b7abe2c991ce4a9954ad8cb311051b6039fb804e612f4d1e5404f9",
+        "bytes": 7166
+      },
+      "jarvis/entry.py": {
+        "exists": true,
+        "sha256": "4d237e5256312b6337f94557128a838cbb845fa052807f8ce89e014d67d64bfb",
+        "bytes": 11191
+      },
+      "jarvis/cli.py": {
+        "exists": true,
+        "sha256": "dd6113e4af2e6375beb70847073e69dd97ac1f2eba50b758e65ed89741e4a08b",
+        "bytes": 11478
+      },
+      "jarvis/supervisor.py": {
+        "exists": true,
+        "sha256": "4c1fcdc8cba93bd550931074b75e2ebec408508405b00533dca55eb6c6fdf07f",
+        "bytes": 15907
+      },
+      "jarvis/isolation.py": {
+        "exists": false,
+        "sha256": null,
+        "bytes": null
+      },
+      ".uishot/gate_on_verify.py": {
+        "exists": true,
+        "sha256": "6330fcec66ab02c7c0b598de1d6fbfd017d5a5e1e08e8c592d5df5f08434f56a",
+        "bytes": 13423
+      },
+      "assets/jarvis.ico": {
+        "exists": true,
+        "sha256": "a341f71ed8d343f5da3a70a71240179ac2f8f731978adb9045b295f2765a15e5",
+        "bytes": 68455
+      }
+    }
+  },
+  "formal_root": {
+    "path_requested": "E:\\Jarvis",
+    "path_resolved": "E:\\Jarvis",
+    "exists": true,
+    "audit": {
+      "path": "E:\\Jarvis\\data\\audit.jsonl",
+      "bytes": 94507,
+      "sha256": "8f196894d07862eeffced9ba7fb669e0759a1bc90710210b0000f4d34e49a970",
+      "record_count": 142,
+      "last_three_records": [
+        {
+          "ts": "2026-12-31T21:36:08",
+          "request": "启动",
+          "action": "features",
+          "args": {},
+          "risk": "safe",
+          "status": "verified",
+          "exec_ok": true,
+          "verify_ok": true
+        },
+        {
+          "ts": "2026-12-31T21:36:14",
+          "request": "启动",
+          "action": "features",
+          "args": {},
+          "risk": "safe",
+          "status": "verified",
+          "exec_ok": true,
+          "verify_ok": true
+        },
+        {
+          "ts": "2026-12-31T21:37:37",
+          "request": "启动",
+          "action": "features",
+          "args": {},
+          "risk": "safe",
+          "status": "verified",
+          "exec_ok": true,
+          "verify_ok": true
+        }
+      ]
+    },
+    "key_files": {
+      "models/Qwen3-8B-Q4_K_M.gguf": {
+        "exists": true,
+        "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+        "bytes": 5027783488
+      },
+      "runtime/llama-server.exe": {
+        "exists": true,
+        "sha256": "97e90fb59b1bfa5a4922f654aab1130f3e5b09429d1dc9f06ef39c9b8f61b23c",
+        "bytes": 21688
+      },
+      "runtime/backend-manifest.json": {
+        "exists": true,
+        "sha256": "10a2cee0f759fe0d291fe3d529e718b739b4e9d8ab2ecd9b4dabc756121329c0",
+        "bytes": 981
+      },
+      "runtime/llama-server.log": {
+        "exists": true,
+        "sha256": "d1d211a96d44837e6a92e93f95c3515446b83039da890deadbf25870d935111c",
+        "bytes": 726
+      },
+      "data/audit.jsonl": {
+        "exists": true,
+        "sha256": "8f196894d07862eeffced9ba7fb669e0759a1bc90710210b0000f4d34e49a970",
+        "bytes": 94507
+      },
+      "data/audit.key": {
+        "exists": true,
+        "sha256": "f8114254f9aa4249c2520acdde1797a24f81c90d506ceafec5eb9d3a31bd89e3",
+        "bytes": 300
+      },
+      "data/identity.json": {
+        "exists": true,
+        "sha256": "bb78b593e027cd454e7572e9031d2da16a209b0f9b7914f3aacaa096ed9bdf03",
+        "bytes": 1179
+      },
+      "data/memory.db": {
+        "exists": true,
+        "sha256": "8ccdbb73b26e14c93ded875e16867b4502d6e48c27811090ef25deeafbc3ddb2",
+        "bytes": 90112
+      },
+      "data/tasks.db": {
+        "exists": true,
+        "sha256": "0ab48b25cba617ed3a4acca0161813b314c095ef63544bb4af60769eb1012977",
+        "bytes": 4096
+      }
+    }
+  },
+  "formal_fingerprint_summary": {
+    "file_count": 1511,
+    "total_bytes": 9465126632,
+    "reparse_points": [],
+    "non_regular": []
+  },
+  "desktop_shortcut": {
+    "exists": true,
+    "path": "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis.lnk",
+    "bytes": 2453,
+    "sha256": "3464bdd2b0978dc156ed39ea2472c78fab0dd34269f231f86aa34e986bbddae3",
+    "mtime_utc": "2026-12-05T04:35:25Z",
+    "target_executable": null,
+    "target_script": "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis\\launch.pyw"
+  },
+  "processes_and_ports": {
+    "matching_processes": [
+      {
+        "image": "llama-server.exe",
+        "pid": "24524"
+      },
+      {
+        "image": "llama-server.exe",
+        "pid": "14720"
+      },
+      {
+        "image": "llama-server.exe",
+        "pid": "27324"
+      },
+      {
+        "image": "python.exe",
+        "pid": "43808"
+      }
+    ],
+    "port_8765_lines": []
+  },
+  "acl_state": {
+    "target_count": 22,
+    "all_match_expected": true,
+    "mismatches": [],
+    "current_user_sid": "S-1-5-21-110481005-1684135374-2650112510-1001"
+  },
+  "vs_history": {
+    "history_source": "C:\\Users\\SHAONVDEMENG\\Desktop\\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-03-IMPLEMENTATION-01-CORRECTION-01\\05-evidence\\wp05-formal-protection-final.json",
+    "formal_file_count_now": 1511,
+    "formal_total_bytes_now": 9465126632,
+    "formal_file_count_history": 1511,
+    "formal_total_bytes_history": 9465126632,
+    "formal_count_matches_history": true,
+    "formal_bytes_matches_history": true,
+    "audit_sha_now": "8f196894d07862eeffced9ba7fb669e0759a1bc90710210b0000f4d34e49a970",
+    "audit_sha_history": "8f196894d07862eeffced9ba7fb669e0759a1bc90710210b0000f4d34e49a970",
+    "audit_matches_history": true,
+    "audit_records_now": 142,
+    "audit_records_history": 142,
+    "acl_targets_now": 22,
+    "acl_all_match_history_expected": true,
+    "shortcut_sha_now": "3464bdd2b0978dc156ed39ea2472c78fab0dd34269f231f86aa34e986bbddae3",
+    "shortcut_matches_history": true,
+    "source_head_now": "e0171d8d45b189ed1034cab2a69570ecee786b44",
+    "source_head_history": null,
+    "vs_history_formal_before": {
+      "history_captured_utc": "2027-01-01T03:23:38Z",
+      "added": [],
+      "removed": [],
+      "changed": [],
+      "identical": true
+    }
+  }
+}

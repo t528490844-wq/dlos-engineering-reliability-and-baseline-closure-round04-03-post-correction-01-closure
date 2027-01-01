@@ -1,0 +1,4 @@
+collecting and hashing workspace files...
+files: 869 bytes: 1038514347 hash time: 1.3 s
+zip: 1021499908 B 871 members, time: 8.4 s
+ARCHIVE VERIFY all_ok= True checks= {'zip_crc_test': 'OK', 'member_count': 871, 'expected_member_count': 871, 'member_count_match': True, 'declared_uncompressed_bytes': 1038823128, 'actual_extracted_bytes': 1038823128, 'bytes_match': True, 'manifest_sha_ok': True, 'sha256sums_sha_ok': True, 'missing': [], 'mismatches': [], 'extra': [], 'key_files_byte_identical': True, 'all_ok': True, 'verify_root_cleaned': True}

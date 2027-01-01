@@ -1,0 +1,60 @@
+{
+  "schema": "dlos.postcorr01.apply-registered.v1",
+  "captured_utc": "2027-01-01T06:04:07Z",
+  "mode": "deploy",
+  "target": "E:\\DLOS-POSTCORR01-ROLLBACK-SITE",
+  "ok": false,
+  "precheck_mismatches": [
+    {
+      "path": ".uishot/gate_on_verify.py",
+      "expected": "6330fcec66ab02c7c0b598de1d6fbfd017d5a5e1e08e8c592d5df5f08434f56a",
+      "actual": "85713b835953a340966ee28512fcfcfb6f401dd67c89622caaa5f379a4517138"
+    },
+    {
+      "path": "app.py",
+      "expected": "a3f40a2bce6a1b9c37939e5ccbdec7f2bc604ecd475a59924d34d8393afc3b26",
+      "actual": "0e4e394dc44f332838dc5e955e6d04466f0fdacd222b1a8e89355322a937d247"
+    },
+    {
+      "path": "core_main.py",
+      "expected": "4645a7d4205614f14d66433cbde1a77096d72a0d48834a9c7961b7af1c385d96",
+      "actual": "54da9661268c5fb04eff1d762cebae12151835d1685f58108b71bee5abb33868"
+    },
+    {
+      "path": "inference_main.py",
+      "expected": "2b34334550429811a97492ac98c810753fbd805ccaf22dfdbd9ceb8e322137a3",
+      "actual": "f3e9d7ee07c442d87626cadf741209a3f00d358be278b8cb6520521f0279b477"
+    },
+    {
+      "path": "jarvis/cli.py",
+      "expected": "dd6113e4af2e6375beb70847073e69dd97ac1f2eba50b758e65ed89741e4a08b",
+      "actual": "3fce2b68c248d9ea69a6ab80995da00b230eaa3f075aba804f6a5bb95a785727"
+    },
+    {
+      "path": "jarvis/config.py",
+      "expected": "6da0e27d65b7abe2c991ce4a9954ad8cb311051b6039fb804e612f4d1e5404f9",
+      "actual": "0769bb3f7310a7300dc6993d27f2446b60c5a49860c71c244892c548a27b5eb4"
+    },
+    {
+      "path": "jarvis/entry.py",
+      "expected": "4d237e5256312b6337f94557128a838cbb845fa052807f8ce89e014d67d64bfb",
+      "actual": "66f0a1f6c65dcf24463fafc1b72204fc490cd210cd7f0487fda4b1c7e222cbc1"
+    },
+    {
+      "path": "jarvis/isolation.py",
+      "expected": null,
+      "actual": "96187093f321fbd8ec2f273434803b2465262be2ab6663dd03ed66731bb126be"
+    },
+    {
+      "path": "jarvis/supervisor.py",
+      "expected": "4c1fcdc8cba93bd550931074b75e2ebec408508405b00533dca55eb6c6fdf07f",
+      "actual": "c216d04dad6e0fd9ff85d26a79075241edf6c55b124c2356c96e256b04844d3b"
+    },
+    {
+      "path": "launch.pyw",
+      "expected": "13802eba9f6fd3e47b212af3e12c9e2ffa01218146c83dc9f23ded524f693307",
+      "actual": "ca3718022c696937ccf354a8bd9ac49d357d70960f1443b9a4cabe6638da8e2d"
+    }
+  ],
+  "stopped_reason": "version_mismatch_no_writes"
+}

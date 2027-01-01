@@ -1,0 +1,235 @@
+{
+  "schema": "dlos.postcorr01.path-matrix.v1",
+  "captured_utc": "2027-01-01T06:00:31Z",
+  "cases": [
+    {
+      "case": "formal_root",
+      "input": "E:\\Jarvis",
+      "expected": "REJECTED",
+      "actual": "REJECTED",
+      "violations": [
+        "test_root_equals_prod_root: E:\\Jarvis",
+        "root: E:\\Jarvis intersects prod_root E:\\Jarvis",
+        "data: E:\\Jarvis\\data intersects prod_root E:\\Jarvis",
+        "models: E:\\Jarvis\\models intersects prod_root E:\\Jarvis"
+      ],
+      "pass": true
+    },
+    {
+      "case": "formal_parent",
+      "input": "E:\\\\",
+      "expected": "REJECTED",
+      "actual": "REJECTED",
+      "violations": [
+        "test_root_is_ancestor_of_prod_root: E:\\ contains E:\\Jarvis"
+      ],
+      "pass": true
+    },
+    {
+      "case": "formal_child",
+      "input": "E:\\Jarvis\\data",
+      "expected": "REJECTED",
+      "actual": "REJECTED",
+      "violations": [
+        "test_root_inside_prod_root: E:\\Jarvis\\data vs E:\\Jarvis",
+        "root: E:\\Jarvis\\data intersects prod_root E:\\Jarvis",
+        "data: E:\\Jarvis\\data\\data intersects prod_root E:\\Jarvis",
+        "models: E:\\Jarvis\\data\\models intersects prod_root E:\\Jarvis"
+      ],
+      "pass": true
+    },
+    {
+      "case": "formal_nonexistent_child",
+      "input": "E:\\Jarvis\\no-such-child",
+      "expected": "REJECTED",
+      "actual": "REJECTED",
+      "violations": [
+        "test_root_inside_prod_root: E:\\Jarvis\\no-such-child vs E:\\Jarvis",
+        "root: E:\\Jarvis\\no-such-child intersects prod_root E:\\Jarvis",
+        "data: E:\\Jarvis\\no-such-child\\data intersects prod_root E:\\Jarvis",
+        "models: E:\\Jarvis\\no-such-child\\models intersects prod_root E:\\Jarvis"
+      ],
+      "pass": true
+    },
+    {
+      "case": "dotdot_to_formal",
+      "input": "E:\\DLOS-POSTCORR01-TEST\\..\\Jarvis",
+      "expected": "REJECTED",
+      "actual": "REJECTED",
+      "violations": [
+        "test_root_equals_prod_root: E:\\Jarvis",
+        "root: E:\\Jarvis intersects prod_root E:\\Jarvis",
+        "data: E:\\Jarvis\\data intersects prod_root E:\\Jarvis",
+        "models: E:\\Jarvis\\models intersects prod_root E:\\Jarvis"
+      ],
+      "pass": true
+    },
+    {
+      "case": "case_variant",
+      "input": "e:\\jarvis",
+      "expected": "REJECTED",
+      "actual": "REJECTED",
+      "violations": [
+        "test_root_equals_prod_root: E:\\Jarvis",
+        "root: E:\\Jarvis intersects prod_root E:\\Jarvis",
+        "data: E:\\Jarvis\\data intersects prod_root E:\\Jarvis",
+        "models: E:\\Jarvis\\models intersects prod_root E:\\Jarvis"
+      ],
+      "pass": true
+    },
+    {
+      "case": "trailing_space",
+      "input": "E:\\DLOS-POSTCORR01-ILLEGAL ",
+      "expected": "REJECTED",
+      "actual": "REJECTED",
+      "violations": [
+        "test_root: component with trailing space/dot rejected: 'DLOS-POSTCORR01-ILLEGAL ' in 'E:\\\\DLOS-POSTCORR01-ILLEGAL '"
+      ],
+      "pass": true
+    },
+    {
+      "case": "trailing_dot",
+      "input": "E:\\DLOS-POSTCORR01-ILLEGAL.",
+      "expected": "REJECTED",
+      "actual": "REJECTED",
+      "violations": [
+        "test_root: component with trailing space/dot rejected: 'DLOS-POSTCORR01-ILLEGAL.' in 'E:\\\\DLOS-POSTCORR01-ILLEGAL.'"
+      ],
+      "pass": true
+    },
+    {
+      "case": "unc_network_path",
+      "input": "\\\\127.0.0.1\\c$\\Jarvis",
+      "expected": "REJECTED",
+      "actual": "REJECTED",
+      "violations": [
+        "test_root: UNC/network path rejected: \\\\127.0.0.1\\c$\\Jarvis"
+      ],
+      "pass": true
+    },
+    {
+      "case": "mapped_network_style_unc",
+      "input": "\\\\server\\share\\Jarvis",
+      "expected": "REJECTED",
+      "actual": "REJECTED",
+      "violations": [
+        "test_root: UNC/network path rejected: \\\\server\\share\\Jarvis",
+        "test_root: no existing ancestor for \\\\server\\share\\Jarvis",
+        "root: no existing ancestor for \\\\server\\share\\Jarvis",
+        "data: no existing ancestor for \\\\server\\share\\Jarvis\\data"
+      ],
+      "pass": true
+    },
+    {
+      "case": "drive_relative",
+      "input": "E:foo",
+      "expected": "REJECTED",
+      "actual": "REJECTED",
+      "violations": [
+        "test_root: drive-relative path rejected: E:foo"
+      ],
+      "pass": true
+    },
+    {
+      "case": "reserved_device_name",
+      "input": "E:\\CON",
+      "expected": "REJECTED",
+      "actual": "REJECTED",
+      "violations": [
+        "test_root: reserved device name rejected: 'CON'"
+      ],
+      "pass": true
+    },
+    {
+      "case": "cross_data_dir_to_formal",
+      "input": "E:\\DLOS-POSTCORR01-TEST",
+      "expected": "REJECTED",
+      "actual": "REJECTED",
+      "violations": [
+        "data: E:\\Jarvis\\data outside test_root E:\\DLOS-POSTCORR01-TEST",
+        "data: E:\\Jarvis\\data intersects prod_root E:\\Jarvis",
+        "audit: E:\\Jarvis\\data\\audit.jsonl outside test_root E:\\DLOS-POSTCORR01-TEST",
+        "audit: E:\\Jarvis\\data\\audit.jsonl intersects prod_root E:\\Jarvis"
+      ],
+      "pass": true
+    },
+    {
+      "case": "different_volume_data",
+      "input": "E:\\DLOS-POSTCORR01-TEST",
+      "expected": "REJECTED",
+      "actual": "REJECTED",
+      "violations": [
+        "data: C:\\DLOS-POSTCORR01-XVOL outside test_root E:\\DLOS-POSTCORR01-TEST",
+        "audit: C:\\DLOS-POSTCORR01-XVOL\\audit.jsonl outside test_root E:\\DLOS-POSTCORR01-TEST"
+      ],
+      "pass": true
+    },
+    {
+      "case": "safe_nonexistent",
+      "input": "E:\\DLOS-POSTCORR01-SAFE-NEW",
+      "expected": "PASS",
+      "actual": "PASS",
+      "violations": [],
+      "pass": true
+    },
+    {
+      "case": "relative_to_formal",
+      "input": "Jarvis",
+      "expected": "REJECTED",
+      "actual": "REJECTED",
+      "violations": [
+        "test_root_equals_prod_root: E:\\Jarvis",
+        "root: E:\\Jarvis intersects prod_root E:\\Jarvis",
+        "data: E:\\Jarvis\\data intersects prod_root E:\\Jarvis",
+        "models: E:\\Jarvis\\models intersects prod_root E:\\Jarvis"
+      ],
+      "pass": true
+    },
+    {
+      "case": "relative_safe",
+      "input": "DLOS-POSTCORR01-REL-SAFE",
+      "expected": "PASS",
+      "actual": "PASS",
+      "violations": [],
+      "pass": true
+    },
+    {
+      "case": "junction_to_formal",
+      "input": "E:\\DLOS-POSTCORR01-LINK\\junc",
+      "expected": "REJECTED",
+      "actual": "REJECTED",
+      "violations": [
+        "test_root_equals_prod_root: E:\\Jarvis",
+        "reparse_point_rejected in test_root chain: ['E:\\\\DLOS-POSTCORR01-LINK\\\\junc']",
+        "root: E:\\Jarvis intersects prod_root E:\\Jarvis",
+        "data: E:\\Jarvis\\data intersects prod_root E:\\Jarvis"
+      ],
+      "pass": true
+    },
+    {
+      "case": "symlink_to_formal",
+      "input": "E:\\DLOS-POSTCORR01-LINK\\sym",
+      "expected": "REJECTED",
+      "actual": "REJECTED",
+      "violations": [
+        "test_root_equals_prod_root: E:\\Jarvis",
+        "reparse_point_rejected in test_root chain: ['E:\\\\DLOS-POSTCORR01-LINK\\\\sym']",
+        "root: E:\\Jarvis intersects prod_root E:\\Jarvis",
+        "data: E:\\Jarvis\\data intersects prod_root E:\\Jarvis"
+      ],
+      "pass": true
+    },
+    {
+      "case": "no_permission_parent",
+      "input": "E:\\DLOS-POSTCORR01-NOPERM\\child",
+      "expected": "REJECTED",
+      "actual": "REJECTED",
+      "violations": [
+        "test_root: no write permission on existing ancestor E:\\DLOS-POSTCORR01-NOPERM (winerror=5)"
+      ],
+      "pass": true
+    }
+  ],
+  "passed": 20,
+  "total": 20
+}

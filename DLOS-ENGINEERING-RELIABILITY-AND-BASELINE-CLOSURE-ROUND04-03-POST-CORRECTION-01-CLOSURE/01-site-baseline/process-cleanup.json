@@ -1,0 +1,27 @@
+{
+  "schema": "dlos.postcorr01.process-cleanup.v1",
+  "captured_utc": "2027-01-01T05:53:03Z",
+  "found": [
+    {
+      "pid": 24524,
+      "image": "llama-server.exe",
+      "cmd": "E:////DLOS-IMPL01-CORR01-GATE-TEST////runtime////llama-server.exe -m E:////DLOS-IMPL01-CORR01-GATE-TEST////models////Qwen3-8B-Q4_K_M.gguf --port 50993 ..."
+    },
+    {
+      "pid": 14720,
+      "image": "llama-server.exe",
+      "cmd": "... --port 61572 ..."
+    },
+    {
+      "pid": 27324,
+      "image": "llama-server.exe",
+      "cmd": "... --port 53343 ..."
+    }
+  ],
+  "killed": [
+    24524,
+    14720,
+    27324
+  ],
+  "note": "三条进程均为上一轮 CORRECTION-01 测试遗留的 llama-server（命令行指向旧测试根 E:////DLOS-IMPL01-CORR01-GATE-TEST），不属于正式生产进程；正式数据目录 E:////Jarvis 与 8765 端口均无服务监听。"
+}

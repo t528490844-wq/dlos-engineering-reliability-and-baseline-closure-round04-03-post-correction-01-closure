@@ -1,0 +1,220 @@
+{
+  "schema": "dlos.postcorr01.illegal-launch.v1",
+  "captured_utc": "2027-01-01T06:00:36Z",
+  "launch": [
+    {
+      "entry": "launch.pyw",
+      "input": "E:\\Jarvis",
+      "rc": 4,
+      "ok": true,
+      "output_head": [
+        "隔离预检失败，拒绝启动（未进行任何文件写入）：",
+        "  - test_root_equals_prod_root: E:\\Jarvis",
+        "  - root: E:\\Jarvis intersects prod_root E:\\Jarvis"
+      ],
+      "formal_tmp_exists": false,
+      "formal_logs_exists": false,
+      "formal_audit_same": true
+    },
+    {
+      "entry": "launch.pyw",
+      "input": "E:\\\\",
+      "rc": 4,
+      "ok": true,
+      "output_head": [
+        "隔离预检失败，拒绝启动（未进行任何文件写入）：",
+        "  - test_root_is_ancestor_of_prod_root: E:\\ contains E:\\Jarvis"
+      ],
+      "formal_tmp_exists": false,
+      "formal_logs_exists": false,
+      "formal_audit_same": true
+    },
+    {
+      "entry": "launch.pyw",
+      "input": "E:\\Jarvis\\data",
+      "rc": 4,
+      "ok": true,
+      "output_head": [
+        "隔离预检失败，拒绝启动（未进行任何文件写入）：",
+        "  - test_root_inside_prod_root: E:\\Jarvis\\data vs E:\\Jarvis",
+        "  - root: E:\\Jarvis\\data intersects prod_root E:\\Jarvis"
+      ],
+      "formal_tmp_exists": false,
+      "formal_logs_exists": false,
+      "formal_audit_same": true
+    },
+    {
+      "entry": "launch.pyw",
+      "input": "E:\\Jarvis\\no-such-child",
+      "rc": 4,
+      "ok": true,
+      "output_head": [
+        "隔离预检失败，拒绝启动（未进行任何文件写入）：",
+        "  - test_root_inside_prod_root: E:\\Jarvis\\no-such-child vs E:\\Jarvis",
+        "  - root: E:\\Jarvis\\no-such-child intersects prod_root E:\\Jarvis"
+      ],
+      "formal_tmp_exists": false,
+      "formal_logs_exists": false,
+      "formal_audit_same": true
+    },
+    {
+      "entry": "launch.pyw",
+      "input": "E:\\DLOS-POSTCORR01-ILLEGAL ",
+      "rc": 4,
+      "ok": true,
+      "output_head": [
+        "隔离预检失败，拒绝启动（未进行任何文件写入）：",
+        "  - test_root: component with trailing space/dot rejected: 'DLOS-POSTCORR01-ILLEGAL ' in 'E:\\\\DLOS-POSTCORR01-ILLEGAL '"
+      ],
+      "formal_tmp_exists": false,
+      "formal_logs_exists": false,
+      "formal_audit_same": true
+    },
+    {
+      "entry": "launch.pyw",
+      "input": "E:\\DLOS-POSTCORR01-ILLEGAL.",
+      "rc": 4,
+      "ok": true,
+      "output_head": [
+        "隔离预检失败，拒绝启动（未进行任何文件写入）：",
+        "  - test_root: component with trailing space/dot rejected: 'DLOS-POSTCORR01-ILLEGAL.' in 'E:\\\\DLOS-POSTCORR01-ILLEGAL.'"
+      ],
+      "formal_tmp_exists": false,
+      "formal_logs_exists": false,
+      "formal_audit_same": true
+    },
+    {
+      "entry": "launch.pyw",
+      "input": "\\\\127.0.0.1\\c$\\Jarvis",
+      "rc": 4,
+      "ok": true,
+      "output_head": [
+        "隔离预检失败，拒绝启动（未进行任何文件写入）：",
+        "  - test_root: UNC/network path rejected: \\\\127.0.0.1\\c$\\Jarvis"
+      ],
+      "formal_tmp_exists": false,
+      "formal_logs_exists": false,
+      "formal_audit_same": true
+    },
+    {
+      "entry": "launch.pyw",
+      "input": "E:foo",
+      "rc": 4,
+      "ok": true,
+      "output_head": [
+        "隔离预检失败，拒绝启动（未进行任何文件写入）：",
+        "  - test_root: drive-relative path rejected: E:foo"
+      ],
+      "formal_tmp_exists": false,
+      "formal_logs_exists": false,
+      "formal_audit_same": true
+    }
+  ],
+  "gate": [
+    {
+      "case": "missing",
+      "rc": 2,
+      "ok": true,
+      "output": [
+        "  [FAIL] 正式门禁必须在隔离测试根下运行：请设置 JARVIS_TEST_ROOT（预检未执行；未创建任何目录、未写任何配置）"
+      ]
+    },
+    {
+      "case": "formal_root",
+      "rc": 2,
+      "ok": true,
+      "output": [
+        "  [FAIL] 隔离预检失败，拒绝执行（未创建任何目录/配置）：",
+        "  - test_root_equals_prod_root: E:\\Jarvis",
+        "  - root: E:\\Jarvis intersects prod_root E:\\Jarvis"
+      ]
+    },
+    {
+      "case": "trailing_space",
+      "rc": 2,
+      "ok": true,
+      "output": [
+        "  [FAIL] 隔离预检失败，拒绝执行（未创建任何目录/配置）：",
+        "  - test_root: component with trailing space/dot rejected: 'DLOS-POSTCORR01-GATE-NO ' in 'E:\\\\DLOS-POSTCORR01-GATE-NO '"
+      ]
+    },
+    {
+      "case": "parent",
+      "rc": 2,
+      "ok": true,
+      "output": [
+        "  [FAIL] 隔离预检失败，拒绝执行（未创建任何目录/配置）：",
+        "  - test_root_is_ancestor_of_prod_root: E:\\ contains E:\\Jarvis"
+      ]
+    }
+  ],
+  "other_entries": [
+    {
+      "entry": "app.py",
+      "rc": 1,
+      "ok": true,
+      "output_tail": [
+        "  - outputs: E:\\Jarvis\\outputs intersects prod_root E:\\Jarvis",
+        "  - audit: E:\\Jarvis\\data\\audit.jsonl intersects prod_root E:\\Jarvis",
+        "  - models: no write permission on existing ancestor E:\\Jarvis\\models (winerror=5)"
+      ]
+    },
+    {
+      "entry": "core_main.py",
+      "rc": 1,
+      "ok": true,
+      "output_tail": [
+        "  - outputs: E:\\Jarvis\\outputs intersects prod_root E:\\Jarvis",
+        "  - audit: E:\\Jarvis\\data\\audit.jsonl intersects prod_root E:\\Jarvis",
+        "  - models: no write permission on existing ancestor E:\\Jarvis\\models (winerror=5)"
+      ]
+    },
+    {
+      "entry": "inference_main.py",
+      "rc": 1,
+      "ok": true,
+      "output_tail": [
+        "  - outputs: E:\\Jarvis\\outputs intersects prod_root E:\\Jarvis",
+        "  - audit: E:\\Jarvis\\data\\audit.jsonl intersects prod_root E:\\Jarvis",
+        "  - models: no write permission on existing ancestor E:\\Jarvis\\models (winerror=5)"
+      ]
+    },
+    {
+      "entry": "jarvis.cli",
+      "rc": 4,
+      "ok": true,
+      "output_tail": [
+        "  - outputs: E:\\Jarvis\\outputs intersects prod_root E:\\Jarvis",
+        "  - audit: E:\\Jarvis\\data\\audit.jsonl intersects prod_root E:\\Jarvis",
+        "  - models: no write permission on existing ancestor E:\\Jarvis\\models (winerror=5)"
+      ]
+    },
+    {
+      "entry": "jarvis.supervisor",
+      "rc": 4,
+      "ok": true,
+      "output_tail": [
+        "  - outputs: E:\\Jarvis\\outputs intersects prod_root E:\\Jarvis",
+        "  - audit: E:\\Jarvis\\data\\audit.jsonl intersects prod_root E:\\Jarvis",
+        "  - models: no write permission on existing ancestor E:\\Jarvis\\models (winerror=5)"
+      ]
+    },
+    {
+      "entry": "args_env_contradiction_arg_invalid",
+      "rc": 1,
+      "ok": true,
+      "output_tail": [
+        "  - outputs: E:\\Jarvis\\outputs intersects prod_root E:\\Jarvis",
+        "  - audit: E:\\Jarvis\\data\\audit.jsonl intersects prod_root E:\\Jarvis",
+        "  - models: no write permission on existing ancestor E:\\Jarvis\\models (winerror=5)"
+      ]
+    }
+  ],
+  "finding_F_ARG_ENV": {
+    "id": "F-ARG-ENV",
+    "description": "显式 --test-root 与 JARVIS_TEST_ROOT 矛盾时，当前实现按参数优先，不显式拒绝矛盾；实测生效根为合法参数根，无正式目录写入。",
+    "contradiction_rejected": false,
+    "formal_write_occurred": false,
+    "status": "RESIDUAL_RISK"
+  }
+}

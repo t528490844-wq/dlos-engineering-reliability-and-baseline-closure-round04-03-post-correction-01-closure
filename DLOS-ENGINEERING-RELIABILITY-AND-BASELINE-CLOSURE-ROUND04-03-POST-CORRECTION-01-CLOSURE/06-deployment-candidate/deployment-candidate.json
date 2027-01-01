@@ -1,0 +1,164 @@
+{
+  "schema": "dlos.postcorr01.deployment-candidate.v1",
+  "captured_utc": "2027-01-01T06:03:27Z",
+  "candidate_id": "DLOS-POSTCORR01-CANDIDATE-01",
+  "status": "PREPARED_NOT_DEPLOYED",
+  "base_git_head": "e0171d8d45b189ed1034cab2a69570ecee786b44",
+  "branch": "master",
+  "version_string": "0.35.8",
+  "nearest_tag": "v0.35.8",
+  "nearest_tag_commit": "6be35dc0552ed5daf01a59b7eec2023b00fc3d7f",
+  "tag_equals_head": false,
+  "head_commits_ahead_of_tag": "5",
+  "candidate_code_source": "C:\\Users\\SHAONVDEMENG\\Desktop\\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-03-POST-CORRECTION-01-CLOSURE\\03-remediation-validation\\candidate-code",
+  "candidate_code_file_count": 775,
+  "candidate_code_digest_sha256": "561528886fbe7406f796731c74475a576fc2ffc0b26cacdf3802751fe22f89a7",
+  "tested_code_snapshot": {
+    "file_count": 145,
+    "digest_sha256": "43addf9fa7f5d634c7366bba5413b06926e47b3a2f40262deb0f4bd19d7913b2"
+  },
+  "deployment_files": [
+    {
+      "path": ".uishot/gate_on_verify.py",
+      "site_before_exists": true,
+      "backup_path": "07-rollback/pre-deploy-backup/.uishot/gate_on_verify.py",
+      "candidate_path": "06-deployment-candidate/candidate-files/.uishot/gate_on_verify.py",
+      "site_before_bytes": 13423,
+      "site_before_sha256": "6330fcec66ab02c7c0b598de1d6fbfd017d5a5e1e08e8c592d5df5f08434f56a",
+      "candidate_bytes": 23736,
+      "candidate_sha256": "85713b835953a340966ee28512fcfcfb6f401dd67c89622caaa5f379a4517138"
+    },
+    {
+      "path": "app.py",
+      "site_before_exists": true,
+      "backup_path": "07-rollback/pre-deploy-backup/app.py",
+      "candidate_path": "06-deployment-candidate/candidate-files/app.py",
+      "site_before_bytes": 2154,
+      "site_before_sha256": "a3f40a2bce6a1b9c37939e5ccbdec7f2bc604ecd475a59924d34d8393afc3b26",
+      "candidate_bytes": 2301,
+      "candidate_sha256": "d20de40135479d62fa20738d4b044d56acab7fe6da97c8615a84b1ed05f4fff5"
+    },
+    {
+      "path": "core_main.py",
+      "site_before_exists": true,
+      "backup_path": "07-rollback/pre-deploy-backup/core_main.py",
+      "candidate_path": "06-deployment-candidate/candidate-files/core_main.py",
+      "site_before_bytes": 2093,
+      "site_before_sha256": "4645a7d4205614f14d66433cbde1a77096d72a0d48834a9c7961b7af1c385d96",
+      "candidate_bytes": 2290,
+      "candidate_sha256": "54da9661268c5fb04eff1d762cebae12151835d1685f58108b71bee5abb33868"
+    },
+    {
+      "path": "inference_main.py",
+      "site_before_exists": true,
+      "backup_path": "07-rollback/pre-deploy-backup/inference_main.py",
+      "candidate_path": "06-deployment-candidate/candidate-files/inference_main.py",
+      "site_before_bytes": 4607,
+      "site_before_sha256": "2b34334550429811a97492ac98c810753fbd805ccaf22dfdbd9ceb8e322137a3",
+      "candidate_bytes": 5202,
+      "candidate_sha256": "f3e9d7ee07c442d87626cadf741209a3f00d358be278b8cb6520521f0279b477"
+    },
+    {
+      "path": "jarvis/cli.py",
+      "site_before_exists": true,
+      "backup_path": "07-rollback/pre-deploy-backup/jarvis/cli.py",
+      "candidate_path": "06-deployment-candidate/candidate-files/jarvis/cli.py",
+      "site_before_bytes": 11478,
+      "site_before_sha256": "dd6113e4af2e6375beb70847073e69dd97ac1f2eba50b758e65ed89741e4a08b",
+      "candidate_bytes": 12544,
+      "candidate_sha256": "3fce2b68c248d9ea69a6ab80995da00b230eaa3f075aba804f6a5bb95a785727"
+    },
+    {
+      "path": "jarvis/config.py",
+      "site_before_exists": true,
+      "backup_path": "07-rollback/pre-deploy-backup/jarvis/config.py",
+      "candidate_path": "06-deployment-candidate/candidate-files/jarvis/config.py",
+      "site_before_bytes": 7166,
+      "site_before_sha256": "6da0e27d65b7abe2c991ce4a9954ad8cb311051b6039fb804e612f4d1e5404f9",
+      "candidate_bytes": 11602,
+      "candidate_sha256": "0769bb3f7310a7300dc6993d27f2446b60c5a49860c71c244892c548a27b5eb4"
+    },
+    {
+      "path": "jarvis/entry.py",
+      "site_before_exists": true,
+      "backup_path": "07-rollback/pre-deploy-backup/jarvis/entry.py",
+      "candidate_path": "06-deployment-candidate/candidate-files/jarvis/entry.py",
+      "site_before_bytes": 11191,
+      "site_before_sha256": "4d237e5256312b6337f94557128a838cbb845fa052807f8ce89e014d67d64bfb",
+      "candidate_bytes": 11884,
+      "candidate_sha256": "66f0a1f6c65dcf24463fafc1b72204fc490cd210cd7f0487fda4b1c7e222cbc1"
+    },
+    {
+      "path": "jarvis/isolation.py",
+      "site_before_exists": false,
+      "backup_path": null,
+      "candidate_path": "06-deployment-candidate/candidate-files/jarvis/isolation.py",
+      "site_before_bytes": null,
+      "site_before_sha256": null,
+      "candidate_bytes": 25777,
+      "candidate_sha256": "96187093f321fbd8ec2f273434803b2465262be2ab6663dd03ed66731bb126be"
+    },
+    {
+      "path": "jarvis/supervisor.py",
+      "site_before_exists": true,
+      "backup_path": "07-rollback/pre-deploy-backup/jarvis/supervisor.py",
+      "candidate_path": "06-deployment-candidate/candidate-files/jarvis/supervisor.py",
+      "site_before_bytes": 15907,
+      "site_before_sha256": "4c1fcdc8cba93bd550931074b75e2ebec408508405b00533dca55eb6c6fdf07f",
+      "candidate_bytes": 17691,
+      "candidate_sha256": "c216d04dad6e0fd9ff85d26a79075241edf6c55b124c2356c96e256b04844d3b"
+    },
+    {
+      "path": "launch.pyw",
+      "site_before_exists": true,
+      "backup_path": "07-rollback/pre-deploy-backup/launch.pyw",
+      "candidate_path": "06-deployment-candidate/candidate-files/launch.pyw",
+      "site_before_bytes": 3119,
+      "site_before_sha256": "13802eba9f6fd3e47b212af3e12c9e2ffa01218146c83dc9f23ded524f693307",
+      "candidate_bytes": 8419,
+      "candidate_sha256": "ca3718022c696937ccf354a8bd9ac49d357d70960f1443b9a4cabe6638da8e2d"
+    }
+  ],
+  "entry_files": [
+    "launch.pyw",
+    "app.py",
+    "core_main.py",
+    "inference_main.py",
+    "jarvis/supervisor.py",
+    "jarvis/cli.py",
+    ".uishot/gate_on_verify.py"
+  ],
+  "config_diff": "无（config.toml 字节一致）",
+  "dependencies": {
+    "external_model": "E:\\Jarvis\\models\\Qwen3-8B-Q4_K_M.gguf（不随候选部署，独立复制用于测试）",
+    "external_runtime": "E:\\Jarvis\\runtime\\*（不随候选部署，独立复制用于测试）",
+    "python_deps": "E:\\0\\pydeps（JARVIS_DEPS，未变更）",
+    "candidate_code_tree_digest_sha256": "561528886fbe7406f796731c74475a576fc2ffc0b26cacdf3802751fe22f89a7",
+    "candidate_code_file_count": 775
+  },
+  "build_and_run_requirements": {
+    "python": "3.13.14",
+    "deps_env": "JARVIS_DEPS=E:\\0\\pydeps",
+    "line_endings": "candidate 文件为 CRLF（git autocrlf=true），现场文件为 LF；部署脚本逐字节替换登记文件",
+    "not_for_production_start_without_owner_authorization": true
+  },
+  "verified_capabilities": [
+    "独立复制测试根 22 文件全量 SHA-256 一致且对象独立（nlink=1、inode 不同）",
+    "启动前纯预检与全入口先预检后写入（58/58）",
+    "AUTH-01/02/07 正常启动、完整门禁 14/14 与六项交互验证",
+    "正式目录全量指纹与 22 项 ACL 状态保持",
+    "独立测试环境回滚演练（见 07-rollback/）"
+  ],
+  "unverified_or_limited_capabilities": [
+    "未部署到正式源码目录，未切换桌面快捷方式，未获生产部署授权",
+    "未跨机器/跨环境复现（仅同机独立目录）",
+    "未启动 8 小时/长时间稳定性测试、未启用 L4/ComfyUI/自学习",
+    "ACL 所有者/管理员与特权绕过限制仍存在（Owner D-01 临时状态）",
+    "参数/环境矛盾按参数优先，未显式拒绝矛盾（F-ARG-ENV）"
+  ],
+  "known_risks": [
+    "候选未部署，现场仍运行未修复的 Desktop\\Jarvis\\launch.pyw（AUTH-07 现场未关闭）",
+    "22 项 ACL Deny 属受控临时状态，非永久生产安全策略",
+    "目录固定仅覆盖进程生命周期，存在理论 TOCTOU 残余窗口"
+  ]
+}

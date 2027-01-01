@@ -1,0 +1,41 @@
+{
+  "schema": "dlos.gate.engineering-identity.v1",
+  "start_time_local": "2027-01-01 14:01:29 +0800",
+  "start_time_utc": "2027-01-01T06:01:29Z",
+  "end_time_local": "2027-01-01 14:01:37 +0800",
+  "end_time_utc": "2027-01-01T06:01:37Z",
+  "git_head": "e0171d8d45b189ed1034cab2a69570ecee786b44",
+  "branch": "master",
+  "workspace_clean": false,
+  "tracked_diff_status": "dirty(8 lines)",
+  "tracked_diff_sha256": "8f2c30545943cc3f34bc3473851ec97eaff1f98561a5c55e96a0092cf50b94d9",
+  "staged_diff_status": "clean",
+  "untracked_file_count": 1,
+  "untracked_list_sha256": "733415b264ad9790687c7b8a6cb8d099aaf38655586ea32f3b023933ba683fdf",
+  "untracked_sample": [
+    "jarvis/isolation.py"
+  ],
+  "untracked_ignored_count": 1,
+  "untracked_ignored_sample": [
+    ".uishot/gate_on_verify.py"
+  ],
+  "version_string": "0.35.8",
+  "version_source_sha256": "e015cdf78acbf6e3090258f48be2efe17b9790b549c7072c005fe3510df39333",
+  "nearest_tag": "v0.35.8",
+  "nearest_tag_commit": "6be35dc0552ed5daf01a59b7eec2023b00fc3d7f",
+  "tag_equals_head": false,
+  "head_commits_ahead_of_tag": "5",
+  "test_code_snapshot": {
+    "file_count": 145,
+    "digest_sha256": "43addf9fa7f5d634c7366bba5413b06926e47b3a2f40262deb0f4bd19d7913b2"
+  },
+  "test_config_identity": {
+    "isolated_config_path": "E:\\DLOS-POSTCORR01-TEST\\tmp\\jarvis-gateon-28140-cbec8ef8\\config.toml",
+    "isolated_config_sha256": "b11067acc6456f2f95620e3d765529e5588847150a30ff85fd3608b9bcc4c8c4",
+    "template_config_path": "C:\\Users\\SHAONVDEMENG\\Desktop\\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-03-POST-CORRECTION-01-CLOSURE\\03-remediation-validation\\candidate-code\\config.toml",
+    "template_config_sha256": "b1cddce6ee07cc8285b3d6910ad95b65800025b437cc3dc560022f94c9761a2f",
+    "require_auth": true
+  },
+  "end_snapshot_match": true,
+  "unavailable_fields": []
+}

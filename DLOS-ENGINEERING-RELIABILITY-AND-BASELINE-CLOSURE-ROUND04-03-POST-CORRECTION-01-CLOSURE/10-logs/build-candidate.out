@@ -1,0 +1,3 @@
+semantic_changed: ['.uishot/gate_on_verify.py', 'app.py', 'core_main.py', 'inference_main.py', 'jarvis/cli.py', 'jarvis/config.py', 'jarvis/entry.py', 'jarvis/isolation.py', 'jarvis/supervisor.py', 'launch.pyw']
+forbidden: [] line_ending_only: 150
+CANDIDATE FILES: 10 all_ok=True

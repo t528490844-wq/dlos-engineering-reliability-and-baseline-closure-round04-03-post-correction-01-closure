@@ -1,0 +1,39 @@
+{
+  "schema": "dlos.postcorr01.formal-protection-final.v1",
+  "captured_utc": "2027-01-01T06:06:06Z",
+  "formal_root": "E:\\Jarvis",
+  "before_file_count": 1511,
+  "before_total_bytes": 9465126632,
+  "after_file_count": 1511,
+  "after_total_bytes": 9465126632,
+  "files_identical": true,
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "reparse_before": [],
+  "reparse_after": [],
+  "audit": {
+    "sha256_before": "8f196894d07862eeffced9ba7fb669e0759a1bc90710210b0000f4d34e49a970",
+    "sha256_after": "8f196894d07862eeffced9ba7fb669e0759a1bc90710210b0000f4d34e49a970",
+    "record_count": 142,
+    "record_count_before": 142,
+    "last_three_records": [
+      "{\"ts\": \"2026-12-31T21:36:08\", \"request\": \"启动\", \"action\": \"features\", \"args\": {}, \"risk\": \"safe\", \"status\": \"verified\", \"exec_ok\": true, \"verify_ok\": true, \"detail\": \"功能开关：全部关闭：路由 → 直接调用（A 阶段行为）\", \"duration_ms\": 0, \"call_id\": \"\", \"task_id\": \"\", \"status_transition\": \"\", \"perceived_first_token_ms\": null, \"response_first_token_ms\": null, \"extra\": {\"flags\": {\"orchestrator_enabled\": false, \"planner_enabled\": false, \"dag_enabled\": false, \"checkpoint_enabled\": false, \"concurrent_enabled\": false}, \"unknown\": [], \"legacy\": [], \"changed\": {}, \"kind\": \"config\"}, \"prev\": \"10fe21e68995fada240813ca025d87fa2a1b887fcc279c499c8d2fe401d28945\", \"mac\": \"259e0b9ba7e249851f2d97d21aa660f7df2e6b0dd458dca7086ae56dc82d299b\"}",
+      "{\"ts\": \"2026-12-31T21:36:14\", \"request\": \"启动\", \"action\": \"features\", \"args\": {}, \"risk\": \"safe\", \"status\": \"verified\", \"exec_ok\": true, \"verify_ok\": true, \"detail\": \"功能开关：全部关闭：路由 → 直接调用（A 阶段行为）\", \"duration_ms\": 0, \"call_id\": \"\", \"task_id\": \"\", \"status_transition\": \"\", \"perceived_first_token_ms\": null, \"response_first_token_ms\": null, \"extra\": {\"flags\": {\"orchestrator_enabled\": false, \"planner_enabled\": false, \"dag_enabled\": false, \"checkpoint_enabled\": false, \"concurrent_enabled\": false}, \"unknown\": [], \"legacy\": [], \"changed\": {}, \"kind\": \"config\"}, \"prev\": \"259e0b9ba7e249851f2d97d21aa660f7df2e6b0dd458dca7086ae56dc82d299b\", \"mac\": \"e867bddf0f0eefe2e2761016c8dc111f7965075d296ac7d114241fd95ad9801c\"}",
+      "{\"ts\": \"2026-12-31T21:37:37\", \"request\": \"启动\", \"action\": \"features\", \"args\": {}, \"risk\": \"safe\", \"status\": \"verified\", \"exec_ok\": true, \"verify_ok\": true, \"detail\": \"功能开关：全部关闭：路由 → 直接调用（A 阶段行为）\", \"duration_ms\": 0, \"call_id\": \"\", \"task_id\": \"\", \"status_transition\": \"\", \"perceived_first_token_ms\": null, \"response_first_token_ms\": null, \"extra\": {\"flags\": {\"orchestrator_enabled\": false, \"planner_enabled\": false, \"dag_enabled\": false, \"checkpoint_enabled\": false, \"concurrent_enabled\": false}, \"unknown\": [], \"legacy\": [], \"changed\": {}, \"kind\": \"config\"}, \"prev\": \"e867bddf0f0eefe2e2761016c8dc111f7965075d296ac7d114241fd95ad9801c\", \"mac\": \"b54ee090d9a4ab82ef28ed565adb7a27cd3834d334ded0b1e1a5a5c3a38dd6fb\"}"
+    ],
+    "preserved_unchanged": true
+  },
+  "config_unchanged": true,
+  "acl_target_count": 22,
+  "acl_all_unchanged": true,
+  "acl_all_match_owner_ruling": true,
+  "acl_all_file_identities_unchanged": true,
+  "acl_mismatches": [],
+  "high_privilege_limitations": [
+    "所有者/管理员可主动修改 DACL 绕过当前 Deny ACE；当前临时 ACL 不等于强隔离。",
+    "未剥离 SeBackupPrivilege/SeRestorePrivilege 且使用 FILE_FLAG_BACKUP_SEMANTICS 的进程可能绕过普通 ACL。",
+    "独立复制降低测试进程直接接触正式文件的需要，但不等于正式目录获得绝对防护。"
+  ],
+  "all_ok": true
+}

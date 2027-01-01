@@ -1,0 +1,6 @@
+baseline built: 17 files
+deploy: {'rc': 0, 'ok': True, 'registered_files_matched': 10, 'unregistered_changed': []}
+applied check: {'launch_formal_root_rc': 4, 'preflight_reject': True, 'isolation_module_loaded_from_target': True, 'isolation_module_path': 'E:\\DLOS-POSTCORR01-ROLLBACK-SITE\\jarvis\\isolation.py', 'ok': True}
+mismatch stop: {'rc': 3, 'stopped_reason': 'version_mismatch_no_writes', 'no_writes': True, 'ok': True}
+rollback: {'rc': 0, 'ok': True, 'registered_restored': 10, 'added_file_removed': True, 'snapshot_equal_baseline': True, 'baseline_sha256': '233496fc12b6b6b1e2c564e11169dc2cc5005983c9b20d125a6f0967c63e8106', 'after_rollback_sha256': '233496fc12b6b6b1e2c564e11169dc2cc5005983c9b20d125a6f0967c63e8106'}
+ROLLBACK DRILL all_ok= True

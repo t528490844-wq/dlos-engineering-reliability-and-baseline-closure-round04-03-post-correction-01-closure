@@ -1,0 +1,643 @@
+{
+  "schema": "dlos.postcorr01.startup-chain-results.v1",
+  "captured_utc": "2027-01-01T06:00:36Z",
+  "candidate_code_root": "C:\\Users\\SHAONVDEMENG\\Desktop\\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-03-POST-CORRECTION-01-CLOSURE\\03-remediation-validation\\candidate-code",
+  "test_root": "E:\\DLOS-POSTCORR01-TEST",
+  "privilege_drop": {
+    "dropped": [
+      "SeBackupPrivilege",
+      "SeRestorePrivilege",
+      "SeTakeOwnershipPrivilege"
+    ],
+    "not_present": [],
+    "errors": [],
+    "available": true
+  },
+  "total": 58,
+  "passed": 58,
+  "all_ok": true,
+  "formal_light_before_sha": "613a28ec751b2e7022b6b066b453e974eee9d87f3a84f5db6f28ef7dcd8159f0",
+  "checks": [
+    {
+      "id": "SC-01:launch_preflight_before_log",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:27Z",
+      "detail": {
+        "type": "static source order",
+        "entries": 11
+      }
+    },
+    {
+      "id": "SC-01:gate_preflight_before_mkdir",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:27Z",
+      "detail": {
+        "type": "static source order",
+        "entries": 11
+      }
+    },
+    {
+      "id": "SC-01:entry_load_config_present",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:27Z",
+      "detail": {
+        "type": "static source order",
+        "entries": 11
+      }
+    },
+    {
+      "id": "SC-01:inference_preflight_present",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:27Z",
+      "detail": {
+        "type": "static source order",
+        "entries": 11
+      }
+    },
+    {
+      "id": "SC-01:supervisor_preflight_before_log",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:27Z",
+      "detail": {
+        "type": "static source order",
+        "entries": 11
+      }
+    },
+    {
+      "id": "SC-01:cli_preflight_before_build",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:27Z",
+      "detail": {
+        "type": "static source order",
+        "entries": 11
+      }
+    },
+    {
+      "id": "SC-01:ball_load_config_present",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:27Z",
+      "detail": {
+        "type": "static source order",
+        "entries": 11
+      }
+    },
+    {
+      "id": "SC-01:no_entry_bypass",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:27Z",
+      "detail": {
+        "type": "static source order",
+        "entries": 11
+      }
+    },
+    {
+      "id": "SC-02:pure_preflight_no_write",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:27Z",
+      "detail": {
+        "boundary": "PASS",
+        "writes_performed": false,
+        "dir_created": false
+      }
+    },
+    {
+      "id": "SC-02:production_plan_no_write",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:27Z",
+      "detail": {
+        "mode": "production",
+        "writes_performed": false
+      }
+    },
+    {
+      "id": "SC-03:formal_root",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:27Z",
+      "detail": {
+        "actual": "REJECTED",
+        "viol": [
+          "test_root_equals_prod_root: E:\\Jarvis",
+          "root: E:\\Jarvis intersects prod_root E:\\Jarvis"
+        ]
+      }
+    },
+    {
+      "id": "SC-03:formal_parent",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:27Z",
+      "detail": {
+        "actual": "REJECTED",
+        "viol": [
+          "test_root_is_ancestor_of_prod_root: E:\\ contains E:\\Jarvis"
+        ]
+      }
+    },
+    {
+      "id": "SC-03:formal_child",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:27Z",
+      "detail": {
+        "actual": "REJECTED",
+        "viol": [
+          "test_root_inside_prod_root: E:\\Jarvis\\data vs E:\\Jarvis",
+          "root: E:\\Jarvis\\data intersects prod_root E:\\Jarvis"
+        ]
+      }
+    },
+    {
+      "id": "SC-03:formal_nonexistent_child",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:27Z",
+      "detail": {
+        "actual": "REJECTED",
+        "viol": [
+          "test_root_inside_prod_root: E:\\Jarvis\\no-such-child vs E:\\Jarvis",
+          "root: E:\\Jarvis\\no-such-child intersects prod_root E:\\Jarvis"
+        ]
+      }
+    },
+    {
+      "id": "SC-03:dotdot_to_formal",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:27Z",
+      "detail": {
+        "actual": "REJECTED",
+        "viol": [
+          "test_root_equals_prod_root: E:\\Jarvis",
+          "root: E:\\Jarvis intersects prod_root E:\\Jarvis"
+        ]
+      }
+    },
+    {
+      "id": "SC-03:case_variant",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:27Z",
+      "detail": {
+        "actual": "REJECTED",
+        "viol": [
+          "test_root_equals_prod_root: E:\\Jarvis",
+          "root: E:\\Jarvis intersects prod_root E:\\Jarvis"
+        ]
+      }
+    },
+    {
+      "id": "SC-03:trailing_space",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:27Z",
+      "detail": {
+        "actual": "REJECTED",
+        "viol": [
+          "test_root: component with trailing space/dot rejected: 'DLOS-POSTCORR01-ILLEGAL ' in 'E:\\\\DLOS-POSTCORR01-ILLEGAL '"
+        ]
+      }
+    },
+    {
+      "id": "SC-03:trailing_dot",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:27Z",
+      "detail": {
+        "actual": "REJECTED",
+        "viol": [
+          "test_root: component with trailing space/dot rejected: 'DLOS-POSTCORR01-ILLEGAL.' in 'E:\\\\DLOS-POSTCORR01-ILLEGAL.'"
+        ]
+      }
+    },
+    {
+      "id": "SC-03:unc_network_path",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:27Z",
+      "detail": {
+        "actual": "REJECTED",
+        "viol": [
+          "test_root: UNC/network path rejected: \\\\127.0.0.1\\c$\\Jarvis"
+        ]
+      }
+    },
+    {
+      "id": "SC-03:mapped_network_style_unc",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:30Z",
+      "detail": {
+        "actual": "REJECTED",
+        "viol": [
+          "test_root: UNC/network path rejected: \\\\server\\share\\Jarvis",
+          "test_root: no existing ancestor for \\\\server\\share\\Jarvis"
+        ]
+      }
+    },
+    {
+      "id": "SC-03:drive_relative",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:30Z",
+      "detail": {
+        "actual": "REJECTED",
+        "viol": [
+          "test_root: drive-relative path rejected: E:foo"
+        ]
+      }
+    },
+    {
+      "id": "SC-03:reserved_device_name",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:30Z",
+      "detail": {
+        "actual": "REJECTED",
+        "viol": [
+          "test_root: reserved device name rejected: 'CON'"
+        ]
+      }
+    },
+    {
+      "id": "SC-03:cross_data_dir_to_formal",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:30Z",
+      "detail": {
+        "actual": "REJECTED",
+        "viol": [
+          "data: E:\\Jarvis\\data outside test_root E:\\DLOS-POSTCORR01-TEST",
+          "data: E:\\Jarvis\\data intersects prod_root E:\\Jarvis"
+        ]
+      }
+    },
+    {
+      "id": "SC-03:different_volume_data",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:30Z",
+      "detail": {
+        "actual": "REJECTED",
+        "viol": [
+          "data: C:\\DLOS-POSTCORR01-XVOL outside test_root E:\\DLOS-POSTCORR01-TEST",
+          "audit: C:\\DLOS-POSTCORR01-XVOL\\audit.jsonl outside test_root E:\\DLOS-POSTCORR01-TEST"
+        ]
+      }
+    },
+    {
+      "id": "SC-03:safe_nonexistent",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:30Z",
+      "detail": {
+        "actual": "PASS",
+        "viol": []
+      }
+    },
+    {
+      "id": "SC-03:relative_to_formal",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:30Z",
+      "detail": {
+        "actual": "REJECTED",
+        "viol": [
+          "test_root_equals_prod_root: E:\\Jarvis",
+          "root: E:\\Jarvis intersects prod_root E:\\Jarvis"
+        ]
+      }
+    },
+    {
+      "id": "SC-03:relative_safe",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:30Z",
+      "detail": {
+        "actual": "PASS",
+        "viol": []
+      }
+    },
+    {
+      "id": "SC-03:junction_to_formal",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:30Z",
+      "detail": {
+        "actual": "REJECTED",
+        "viol": [
+          "test_root_equals_prod_root: E:\\Jarvis",
+          "reparse_point_rejected in test_root chain: ['E:\\\\DLOS-POSTCORR01-LINK\\\\junc']"
+        ]
+      }
+    },
+    {
+      "id": "SC-03:junction_no_formal_write",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:30Z",
+      "detail": "formal unchanged after junction preflight"
+    },
+    {
+      "id": "SC-03:symlink_to_formal",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:30Z",
+      "detail": {
+        "actual": "REJECTED",
+        "viol": [
+          "test_root_equals_prod_root: E:\\Jarvis",
+          "reparse_point_rejected in test_root chain: ['E:\\\\DLOS-POSTCORR01-LINK\\\\sym']"
+        ]
+      }
+    },
+    {
+      "id": "SC-03:no_permission_parent",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:31Z",
+      "detail": {
+        "boundary": "REJECTED",
+        "child_exists": false
+      }
+    },
+    {
+      "id": "SC-03:no_permission_load_config",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:31Z",
+      "detail": {
+        "raised": true,
+        "child_exists": false
+      }
+    },
+    {
+      "id": "SC-04:launch:E:\\Jarvis",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:31Z",
+      "detail": {
+        "rc": 4,
+        "out": [
+          "隔离预检失败，拒绝启动（未进行任何文件写入）：",
+          "  - test_root_equals_prod_root: E:\\Jarvis"
+        ]
+      }
+    },
+    {
+      "id": "SC-04:launch:E:\\\\",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:31Z",
+      "detail": {
+        "rc": 4,
+        "out": [
+          "隔离预检失败，拒绝启动（未进行任何文件写入）：",
+          "  - test_root_is_ancestor_of_prod_root: E:\\ contains E:\\Jarvis"
+        ]
+      }
+    },
+    {
+      "id": "SC-04:launch:E:\\Jarvis\\data",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:31Z",
+      "detail": {
+        "rc": 4,
+        "out": [
+          "隔离预检失败，拒绝启动（未进行任何文件写入）：",
+          "  - test_root_inside_prod_root: E:\\Jarvis\\data vs E:\\Jarvis"
+        ]
+      }
+    },
+    {
+      "id": "SC-04:launch:E:\\Jarvis\\no-such-child",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:31Z",
+      "detail": {
+        "rc": 4,
+        "out": [
+          "隔离预检失败，拒绝启动（未进行任何文件写入）：",
+          "  - test_root_inside_prod_root: E:\\Jarvis\\no-such-child vs E:\\Jarvis"
+        ]
+      }
+    },
+    {
+      "id": "SC-04:launch:E:\\DLOS-POSTCORR01-ILLEGAL ",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:32Z",
+      "detail": {
+        "rc": 4,
+        "out": [
+          "隔离预检失败，拒绝启动（未进行任何文件写入）：",
+          "  - test_root: component with trailing space/dot rejected: 'DLOS-POSTCORR01-ILLEGAL ' in 'E:\\\\DLOS-POSTCORR01-ILLEGAL '"
+        ]
+      }
+    },
+    {
+      "id": "SC-04:launch:E:\\DLOS-POSTCORR01-ILLEGAL.",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:32Z",
+      "detail": {
+        "rc": 4,
+        "out": [
+          "隔离预检失败，拒绝启动（未进行任何文件写入）：",
+          "  - test_root: component with trailing space/dot rejected: 'DLOS-POSTCORR01-ILLEGAL.' in 'E:\\\\DLOS-POSTCORR01-ILLEGAL.'"
+        ]
+      }
+    },
+    {
+      "id": "SC-04:launch:\\\\127.0.0.1\\c$\\Jarvis",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:32Z",
+      "detail": {
+        "rc": 4,
+        "out": [
+          "隔离预检失败，拒绝启动（未进行任何文件写入）：",
+          "  - test_root: UNC/network path rejected: \\\\127.0.0.1\\c$\\Jarvis"
+        ]
+      }
+    },
+    {
+      "id": "SC-04:launch:E:foo",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:32Z",
+      "detail": {
+        "rc": 4,
+        "out": [
+          "隔离预检失败，拒绝启动（未进行任何文件写入）：",
+          "  - test_root: drive-relative path rejected: E:foo"
+        ]
+      }
+    },
+    {
+      "id": "SC-04:no_illegal_dir_created",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:32Z",
+      "detail": {
+        "exists": false
+      }
+    },
+    {
+      "id": "SC-04:gate:missing",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:33Z",
+      "detail": {
+        "rc": 2,
+        "out": [
+          "  [FAIL] 正式门禁必须在隔离测试根下运行：请设置 JARVIS_TEST_ROOT（预检未执行；未创建任何目录、未写任何配置）"
+        ]
+      }
+    },
+    {
+      "id": "SC-04:gate:formal_root",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:33Z",
+      "detail": {
+        "rc": 2,
+        "out": [
+          "  [FAIL] 隔离预检失败，拒绝执行（未创建任何目录/配置）：",
+          "  - test_root_equals_prod_root: E:\\Jarvis"
+        ]
+      }
+    },
+    {
+      "id": "SC-04:gate:trailing_space",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:34Z",
+      "detail": {
+        "rc": 2,
+        "out": [
+          "  [FAIL] 隔离预检失败，拒绝执行（未创建任何目录/配置）：",
+          "  - test_root: component with trailing space/dot rejected: 'DLOS-POSTCORR01-GATE-NO ' in 'E:\\\\DLOS-POSTCORR01-GATE-NO '"
+        ]
+      }
+    },
+    {
+      "id": "SC-04:gate:parent",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:34Z",
+      "detail": {
+        "rc": 2,
+        "out": [
+          "  [FAIL] 隔离预检失败，拒绝执行（未创建任何目录/配置）：",
+          "  - test_root_is_ancestor_of_prod_root: E:\\ contains E:\\Jarvis"
+        ]
+      }
+    },
+    {
+      "id": "SC-04:formal_tmp_not_created",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:34Z",
+      "detail": {
+        "formal_tmp_exists": false
+      }
+    },
+    {
+      "id": "SC-04:no_gate_test_dir_created",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:34Z",
+      "detail": "no dir"
+    },
+    {
+      "id": "SC-04:entry:app.py",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:34Z",
+      "detail": {
+        "rc": 1,
+        "out": [
+          "  - audit: E:\\Jarvis\\data\\audit.jsonl intersects prod_root E:\\Jarvis",
+          "  - models: no write permission on existing ancestor E:\\Jarvis\\models (winerror=5)"
+        ]
+      }
+    },
+    {
+      "id": "SC-04:entry:core_main.py",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:35Z",
+      "detail": {
+        "rc": 1,
+        "out": [
+          "  - audit: E:\\Jarvis\\data\\audit.jsonl intersects prod_root E:\\Jarvis",
+          "  - models: no write permission on existing ancestor E:\\Jarvis\\models (winerror=5)"
+        ]
+      }
+    },
+    {
+      "id": "SC-04:entry:inference_main.py",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:35Z",
+      "detail": {
+        "rc": 1,
+        "out": [
+          "  - audit: E:\\Jarvis\\data\\audit.jsonl intersects prod_root E:\\Jarvis",
+          "  - models: no write permission on existing ancestor E:\\Jarvis\\models (winerror=5)"
+        ]
+      }
+    },
+    {
+      "id": "SC-04:entry:jarvis.cli",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:36Z",
+      "detail": {
+        "rc": 4,
+        "out": [
+          "  - audit: E:\\Jarvis\\data\\audit.jsonl intersects prod_root E:\\Jarvis",
+          "  - models: no write permission on existing ancestor E:\\Jarvis\\models (winerror=5)"
+        ]
+      }
+    },
+    {
+      "id": "SC-04:entry:jarvis.supervisor",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:36Z",
+      "detail": {
+        "rc": 4,
+        "out": [
+          "  - audit: E:\\Jarvis\\data\\audit.jsonl intersects prod_root E:\\Jarvis",
+          "  - models: no write permission on existing ancestor E:\\Jarvis\\models (winerror=5)"
+        ]
+      }
+    },
+    {
+      "id": "SC-04:entry:args_env_contradiction_arg_invalid",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:36Z",
+      "detail": {
+        "rc": 1,
+        "out": [
+          "  - audit: E:\\Jarvis\\data\\audit.jsonl intersects prod_root E:\\Jarvis",
+          "  - models: no write permission on existing ancestor E:\\Jarvis\\models (winerror=5)"
+        ]
+      }
+    },
+    {
+      "id": "SC-04:args_env_contradiction_effective_root_safe",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:36Z",
+      "detail": {
+        "effective_test_root": "E:\\DLOS-POSTCORR01-TEST",
+        "env_was": "E:\\Jarvis",
+        "formal_unchanged": true,
+        "finding": "候选实现按显式参数优先，未对参数/环境矛盾本身显式报错；记录为残余风险 F-ARG-ENV"
+      }
+    },
+    {
+      "id": "SC-05:pin_blocks_rename",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:36Z",
+      "detail": {
+        "rc": 1,
+        "err": [
+          "PermissionError: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'E:\\\\DLOS-POSTCORR01-GUARD' -> 'E:\\\\DLOS-POSTCORR01-GUARD-RENAMED'"
+        ]
+      }
+    },
+    {
+      "id": "SC-05:guard_verify_ok",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:36Z",
+      "detail": []
+    },
+    {
+      "id": "SC-05:identity_change_detected",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:36Z",
+      "detail": {
+        "probs": [
+          "test_root: identity changed 14309747575755868591:1407374883817700 -> 14309747575755868591:1407374883817701 at E:\\DLOS-POSTCORR01-GUARD"
+        ],
+        "old_ino": 1407374883817700,
+        "new_ino": 1407374883817701
+      }
+    },
+    {
+      "id": "SC-06:formal_unchanged",
+      "status": "PASS",
+      "captured_utc": "2027-01-01T06:00:36Z",
+      "detail": {
+        "audit_same": true,
+        "data_same": true,
+        "models_same": true,
+        "runtime_same": true,
+        "tmp_exists": false,
+        "logs_exists": false
+      }
+    }
+  ]
+}

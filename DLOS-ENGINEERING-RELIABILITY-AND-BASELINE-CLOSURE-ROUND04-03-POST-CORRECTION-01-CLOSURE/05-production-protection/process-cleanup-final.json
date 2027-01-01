@@ -1,0 +1,15 @@
+{
+  "schema": "dlos.postcorr01.process-cleanup-final.v1",
+  "captured_utc": "2027-01-01T06:09:07Z",
+  "found": [
+    {
+      "pid": 41712,
+      "image": "llama-server.exe",
+      "cmd": "E:////DLOS-POSTCORR01-TEST////runtime////llama-server.exe -m E:////DLOS-POSTCORR01-TEST////models////Qwen3-8B-Q4_K_M.gguf --port 61016 -c 32768 -ngl 99 --host 127.0.0.1"
+    }
+  ],
+  "killed": [
+    41712
+  ],
+  "note": "本轮完整门禁后遗留的推理子进程，命令行指向本轮独立复制测试根 E:////DLOS-POSTCORR01-TEST；不属于正式生产进程，已清理。8765 端口无监听；正式 E:////Jarvis 未被启动。"
+}

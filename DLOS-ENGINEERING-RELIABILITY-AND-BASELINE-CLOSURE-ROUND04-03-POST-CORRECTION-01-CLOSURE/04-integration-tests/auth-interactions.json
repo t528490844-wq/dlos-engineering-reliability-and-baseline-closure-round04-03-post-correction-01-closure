@@ -1,0 +1,546 @@
+{
+  "schema": "dlos.postcorr01.auth-interactions.v1",
+  "captured_utc": "2027-01-01T06:01:59Z",
+  "candidate_code_root": "C:\\Users\\SHAONVDEMENG\\Desktop\\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-03-POST-CORRECTION-01-CLOSURE\\03-remediation-validation\\candidate-code",
+  "test_root": "E:\\DLOS-POSTCORR01-TEST",
+  "privilege_drop": {
+    "dropped": [
+      "SeBackupPrivilege",
+      "SeRestorePrivilege",
+      "SeTakeOwnershipPrivilege"
+    ],
+    "not_present": [],
+    "errors": [],
+    "available": true
+  },
+  "copy_reconciliation_all_ok": true,
+  "normal_startup": [
+    {
+      "id": "N-01_first_launch_page_identity",
+      "passed": true,
+      "captured_utc": "2027-01-01T06:00:51Z",
+      "detail": {
+        "pid": 43404,
+        "ready_s": 8.33,
+        "identity_http": 200,
+        "page_http": 200,
+        "page_bytes": 20803,
+        "identity_keys": [
+          "active_sessions",
+          "created_at",
+          "dpapi",
+          "enabled_factors",
+          "factors",
+          "hardware",
+          "initialized",
+          "key_protection",
+          "locked_for",
+          "policies",
+          "policy",
+          "policy_explicit",
+          "policy_text",
+          "require_auth",
+          "session_ttl",
+          "thresholds",
+          "unlocked"
+        ],
+        "log_has_preflight": true,
+        "log_head": [
+          "[launch] 隔离预检：mode=test boundary=PASS test_root=E:\\DLOS-POSTCORR01-TEST log_dir=E:\\DLOS-POSTCORR01-TEST\\logs",
+          "[launch] 实例探测：unreachable（no listener）",
+          "  隔离模式 : test"
+        ]
+      }
+    },
+    {
+      "id": "N-02_config_load_and_isolation",
+      "passed": true,
+      "captured_utc": "2027-01-01T06:00:51Z",
+      "detail": {
+        "config_template": "C:\\Users\\SHAONVDEMENG\\Desktop\\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-03-POST-CORRECTION-01-CLOSURE\\03-remediation-validation\\candidate-code\\config.toml",
+        "config_sha256": "b1cddce6ee07cc8285b3d6910ad95b65800025b437cc3dc560022f94c9761a2f",
+        "mode": "test",
+        "boundary": "PASS",
+        "log_dir": "E:\\DLOS-POSTCORR01-TEST\\logs",
+        "data_dir": "E:\\DLOS-POSTCORR01-TEST\\data",
+        "browser_profile": "E:\\DLOS-POSTCORR01-TEST\\browser-profile",
+        "audit": "E:\\DLOS-POSTCORR01-TEST\\data\\audit.jsonl"
+      }
+    },
+    {
+      "id": "N-03_restart_after_normal_exit",
+      "passed": true,
+      "captured_utc": "2027-01-01T06:01:00Z",
+      "detail": {
+        "pid": 42132,
+        "ready_s": 7.27
+      }
+    },
+    {
+      "id": "N-04_gate_full_independent_copy",
+      "passed": true,
+      "captured_utc": "2027-01-01T06:01:39Z",
+      "detail": {
+        "rc": 0,
+        "elapsed_s": 10.9,
+        "gate_14_of_14": true,
+        "end_snapshot_match": true,
+        "git_head": "e0171d8d45b189ed1034cab2a69570ecee786b44",
+        "branch": "master",
+        "version_string": "0.35.8",
+        "nearest_tag": "v0.35.8",
+        "tag_equals_head": false,
+        "test_code_snapshot": {
+          "file_count": 145,
+          "digest_sha256": "43addf9fa7f5d634c7366bba5413b06926e47b3a2f40262deb0f4bd19d7913b2"
+        },
+        "test_config_identity": {
+          "isolated_config_path": "E:\\DLOS-POSTCORR01-TEST\\tmp\\jarvis-gateon-28140-cbec8ef8\\config.toml",
+          "isolated_config_sha256": "b11067acc6456f2f95620e3d765529e5588847150a30ff85fd3608b9bcc4c8c4",
+          "template_config_path": "C:\\Users\\SHAONVDEMENG\\Desktop\\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-03-POST-CORRECTION-01-CLOSURE\\03-remediation-validation\\candidate-code\\config.toml",
+          "template_config_sha256": "b1cddce6ee07cc8285b3d6910ad95b65800025b437cc3dc560022f94c9761a2f",
+          "require_auth": true
+        },
+        "start_time_utc": "2027-01-01T06:01:29Z",
+        "end_time_utc": "2027-01-01T06:01:37Z"
+      }
+    }
+  ],
+  "auth01": [
+    {
+      "id": "A-01_second_launch_single_instance",
+      "passed": true,
+      "captured_utc": "2027-01-01T06:00:51Z",
+      "detail": {
+        "first_pid": 43404,
+        "second_rc": 0,
+        "first_still_running": true,
+        "log_has_already_running": true
+      }
+    },
+    {
+      "id": "A-02_multiple_launch_single_instance",
+      "passed": true,
+      "captured_utc": "2027-01-01T06:00:51Z",
+      "detail": {
+        "third_rc": 0,
+        "first_pid": 43404,
+        "first_still_running": true
+      }
+    },
+    {
+      "id": "A-03_normal_exit",
+      "passed": true,
+      "captured_utc": "2027-01-01T06:00:53Z",
+      "detail": {
+        "shutdown_http": 200,
+        "exit_code": 0,
+        "port_closed": true
+      }
+    },
+    {
+      "id": "A-04_abnormal_exit_and_recovery",
+      "passed": true,
+      "captured_utc": "2027-01-01T06:01:13Z",
+      "detail": {
+        "first_up": true,
+        "ready_s": 6.71,
+        "port_closed_after_kill": true,
+        "recovered_up": true,
+        "recovery_ready_s": 4.25,
+        "log_dir": "E:\\DLOS-POSTCORR01-TEST\\logs",
+        "formal_logs_exists": false
+      }
+    },
+    {
+      "id": "A-05_foreign_service",
+      "passed": true,
+      "captured_utc": "2027-01-01T06:01:15Z",
+      "detail": {
+        "dummy": "foreign_json",
+        "rc": 2,
+        "elapsed_s": 0.23,
+        "log_has_reject": true
+      }
+    },
+    {
+      "id": "A-06_identity_endpoint_http500",
+      "passed": true,
+      "captured_utc": "2027-01-01T06:01:16Z",
+      "detail": {
+        "dummy": "http500",
+        "rc": 2,
+        "elapsed_s": 0.24,
+        "log_has_reject": true
+      }
+    },
+    {
+      "id": "A-07_service_not_ready",
+      "passed": true,
+      "captured_utc": "2027-01-01T06:01:19Z",
+      "detail": {
+        "dummy": "tcp_not_ready",
+        "rc": 2,
+        "elapsed_s": 1.8,
+        "log_has_reject": true
+      }
+    },
+    {
+      "id": "A-08_recovery_after_foreign",
+      "passed": true,
+      "captured_utc": "2027-01-01T06:01:26Z",
+      "detail": {
+        "up": true,
+        "ready_s": 6.89
+      }
+    }
+  ],
+  "interactions": [
+    {
+      "id": "I-01_auth01_second_launch_with_auth07_preflight",
+      "passed": true,
+      "captured_utc": "2027-01-01T06:01:46Z",
+      "detail": {
+        "first_pid": 43904,
+        "second_rc": 0,
+        "log_preflight": true,
+        "log_single_instance": true
+      }
+    },
+    {
+      "id": "I-02_auth02_identity_with_auth07_test_root",
+      "passed": true,
+      "captured_utc": "2027-01-01T06:01:48Z",
+      "detail": {
+        "isolated_config_path": "E:\\DLOS-POSTCORR01-TEST\\tmp\\jarvis-gateon-28140-cbec8ef8\\config.toml",
+        "template_sha": "b1cddce6ee07cc8285b3d6910ad95b65800025b437cc3dc560022f94c9761a2f",
+        "snapshot_match": true
+      }
+    },
+    {
+      "id": "I-03_auth01_abnormal_exit_log_isolation",
+      "passed": true,
+      "captured_utc": "2027-01-01T06:01:55Z",
+      "detail": {
+        "test_log": "E:\\DLOS-POSTCORR01-TEST\\logs\\app.log",
+        "formal_logs_exists": false,
+        "formal_audit_same": true
+      }
+    },
+    {
+      "id": "I-04_auth02_end_identity_recheck",
+      "passed": true,
+      "captured_utc": "2027-01-01T06:01:55Z",
+      "detail": {
+        "snapshot_start": {
+          "file_count": 145,
+          "digest_sha256": "43addf9fa7f5d634c7366bba5413b06926e47b3a2f40262deb0f4bd19d7913b2"
+        },
+        "snapshot_end": {
+          "file_count": 145,
+          "digest_sha256": "43addf9fa7f5d634c7366bba5413b06926e47b3a2f40262deb0f4bd19d7913b2"
+        },
+        "config_sha256": "b1cddce6ee07cc8285b3d6910ad95b65800025b437cc3dc560022f94c9761a2f",
+        "gate_end_snapshot_match": true
+      }
+    },
+    {
+      "id": "I-05_illegal_path_with_identity_record",
+      "passed": true,
+      "captured_utc": "2027-01-01T06:01:56Z",
+      "detail": {
+        "rc": 4,
+        "output_head": [
+          "隔离预检失败，拒绝启动（未进行任何文件写入）：",
+          "  - test_root_equals_prod_root: E:\\Jarvis"
+        ],
+        "formal_unchanged": true,
+        "candidate_snapshot": "43addf9fa7f5d634c7366bba5413b06926e47b3a2f40262deb0f4bd19d7913b2"
+      }
+    },
+    {
+      "id": "I-06_copy_incomplete_startup_reject",
+      "passed": true,
+      "captured_utc": "2027-01-01T06:01:59Z",
+      "detail": {
+        "rc": 1,
+        "model_missing": true,
+        "tmp_leftover": 0,
+        "formal_unchanged": true,
+        "out_tail": [
+          "  加载真实模型…",
+          "  [FAIL] 模型加载失败：BackendError: 模型 Qwen3-8B 配置了但磁盘上没有对应文件（按 'Qwen3-8B' 在 E:\\DLOS-POSTCORR01-COPYFAIL\\models 下找不到）",
+          "  已清理临时目录：E:\\DLOS-POSTCORR01-COPYFAIL\\tmp\\jarvis-gateon-41172-e32e7222（存在=False）"
+        ],
+        "copy_reconciliation_gate": true
+      }
+    }
+  ],
+  "formal_before": {
+    "audit_sha256": "8f196894d07862eeffced9ba7fb669e0759a1bc90710210b0000f4d34e49a970",
+    "audit_records": 142,
+    "config_exists": false,
+    "tmp_exists": false,
+    "logs_exists": false,
+    "data_files": [
+      "data/audit.jsonl",
+      "data/audit.key",
+      "data/auth.jsonl",
+      "data/forgotten/forgotten-20261205-175752.jsonl",
+      "data/forgotten/forgotten-20261212-174227.jsonl",
+      "data/idempotency.db",
+      "data/idempotency.db-shm",
+      "data/idempotency.db-wal",
+      "data/identity.json",
+      "data/identity.key",
+      "data/lessons.db",
+      "data/memory.db",
+      "data/screenshots/shot_20261204_191341.png",
+      "data/screenshots/shot_20261204_191901.png",
+      "data/screenshots/shot_20261204_194641.png",
+      "data/screenshots/shot_20261204_194908.png",
+      "data/screenshots/shot_20261204_195236.png",
+      "data/screenshots/shot_20261204_195333.png",
+      "data/screenshots/shot_20261204_195337.png",
+      "data/screenshots/shot_20261204_195412.png",
+      "data/screenshots/shot_20261204_201158.png",
+      "data/screenshots/shot_20261204_201445.png",
+      "data/tasks.db",
+      "data/tasks.db-shm",
+      "data/tasks.db-wal"
+    ],
+    "models": {
+      "Bonsai-27B-Q1_0.gguf": [
+        3803452576,
+        1
+      ],
+      "Qwen3-8B-Q4_K_M.gguf": [
+        5027783488,
+        1
+      ]
+    },
+    "runtime": {
+      "backend-manifest.json": [
+        981,
+        1
+      ],
+      "display-data.json": [
+        27291,
+        1
+      ],
+      "engine-protocol-server-artifacts.json": [
+        719,
+        1
+      ],
+      "ggml-base.dll": [
+        727224,
+        1
+      ],
+      "ggml-cpu.dll": [
+        1124024,
+        1
+      ],
+      "ggml-vulkan.dll": [
+        43378360,
+        1
+      ],
+      "ggml_llamacpp.dll": [
+        71864,
+        1
+      ],
+      "liblmstudio_bindings_vulkan.node": [
+        171192,
+        1
+      ],
+      "llama-common.dll": [
+        4473528,
+        1
+      ],
+      "llama-server-impl.dll": [
+        2967736,
+        1
+      ],
+      "llama-server.exe": [
+        21688,
+        1
+      ],
+      "llama-server.log": [
+        726,
+        1
+      ],
+      "llama.dll": [
+        3609784,
+        1
+      ],
+      "llm_engine.dll": [
+        3605688,
+        1
+      ],
+      "llm_engine_vulkan.node": [
+        435384,
+        1
+      ],
+      "lmstudiocore.dll": [
+        588472,
+        1
+      ],
+      "MSVCP140.dll": [
+        652136,
+        1
+      ],
+      "mtmd.dll": [
+        2285240,
+        1
+      ],
+      "VCOMP140.dll": [
+        213864,
+        1
+      ],
+      "VCRUNTIME140.dll": [
+        176488,
+        1
+      ],
+      "VCRUNTIME140_1.dll": [
+        50544,
+        1
+      ]
+    }
+  },
+  "formal_after": {
+    "audit_sha256": "8f196894d07862eeffced9ba7fb669e0759a1bc90710210b0000f4d34e49a970",
+    "audit_records": 142,
+    "config_exists": false,
+    "tmp_exists": false,
+    "logs_exists": false,
+    "data_files": [
+      "data/audit.jsonl",
+      "data/audit.key",
+      "data/auth.jsonl",
+      "data/forgotten/forgotten-20261205-175752.jsonl",
+      "data/forgotten/forgotten-20261212-174227.jsonl",
+      "data/idempotency.db",
+      "data/idempotency.db-shm",
+      "data/idempotency.db-wal",
+      "data/identity.json",
+      "data/identity.key",
+      "data/lessons.db",
+      "data/memory.db",
+      "data/screenshots/shot_20261204_191341.png",
+      "data/screenshots/shot_20261204_191901.png",
+      "data/screenshots/shot_20261204_194641.png",
+      "data/screenshots/shot_20261204_194908.png",
+      "data/screenshots/shot_20261204_195236.png",
+      "data/screenshots/shot_20261204_195333.png",
+      "data/screenshots/shot_20261204_195337.png",
+      "data/screenshots/shot_20261204_195412.png",
+      "data/screenshots/shot_20261204_201158.png",
+      "data/screenshots/shot_20261204_201445.png",
+      "data/tasks.db",
+      "data/tasks.db-shm",
+      "data/tasks.db-wal"
+    ],
+    "models": {
+      "Bonsai-27B-Q1_0.gguf": [
+        3803452576,
+        1
+      ],
+      "Qwen3-8B-Q4_K_M.gguf": [
+        5027783488,
+        1
+      ]
+    },
+    "runtime": {
+      "backend-manifest.json": [
+        981,
+        1
+      ],
+      "display-data.json": [
+        27291,
+        1
+      ],
+      "engine-protocol-server-artifacts.json": [
+        719,
+        1
+      ],
+      "ggml-base.dll": [
+        727224,
+        1
+      ],
+      "ggml-cpu.dll": [
+        1124024,
+        1
+      ],
+      "ggml-vulkan.dll": [
+        43378360,
+        1
+      ],
+      "ggml_llamacpp.dll": [
+        71864,
+        1
+      ],
+      "liblmstudio_bindings_vulkan.node": [
+        171192,
+        1
+      ],
+      "llama-common.dll": [
+        4473528,
+        1
+      ],
+      "llama-server-impl.dll": [
+        2967736,
+        1
+      ],
+      "llama-server.exe": [
+        21688,
+        1
+      ],
+      "llama-server.log": [
+        726,
+        1
+      ],
+      "llama.dll": [
+        3609784,
+        1
+      ],
+      "llm_engine.dll": [
+        3605688,
+        1
+      ],
+      "llm_engine_vulkan.node": [
+        435384,
+        1
+      ],
+      "lmstudiocore.dll": [
+        588472,
+        1
+      ],
+      "MSVCP140.dll": [
+        652136,
+        1
+      ],
+      "mtmd.dll": [
+        2285240,
+        1
+      ],
+      "VCOMP140.dll": [
+        213864,
+        1
+      ],
+      "VCRUNTIME140.dll": [
+        176488,
+        1
+      ],
+      "VCRUNTIME140_1.dll": [
+        50544,
+        1
+      ]
+    }
+  },
+  "formal_unchanged": true,
+  "summary": {
+    "normal": "4/4",
+    "auth01": "8/8",
+    "interactions": "6/6"
+  },
+  "all_ok": true
+}
